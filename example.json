@@ -1,0 +1,11 @@
+{
+  "id": "list-sort",
+  "name": "清单排序",
+  "category": "日常",
+  "url": "https://example.org/tools/list-sort",
+  "version": "1.0.0",
+  "entry": "bin/list-sort",
+  "terms": "书目排序｜清单分类｜清单整理｜sort lists",
+  "example": "--help",
+  "note": "新增登记示例。只登记说明，不执行命令。"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "flow-map",
+    "name": "图解卡片",
+    "category": "图形",
+    "url": "https://example.org/tools/flow-map",
+    "version": "1.0.0",
+    "entry": "bin/flow-map",
+    "terms": "画流程图｜流程图绘制｜流程梳理｜flowchart diagram",
+    "example": "--help",
+    "note": "虚构示例。适合按步骤整理流程。"
+  },
+  {
+    "id": "page-note",
+    "name": "纸页便笺",
+    "category": "文档",
+    "url": "https://example.org/tools/page-note",
+    "version": "1.0.0",
+    "entry": "bin/page-note",
+    "terms": "PDF 阅读｜读书笔记｜文档批注｜annotation",
+    "example": "--help",
+    "note": "仅展示检索，不读取文档。"
+  },
+  {
+    "id": "grid-check",
+    "name": "格子检查",
+    "category": "表格",
+    "url": "https://example.org/tools/grid-check",
+    "version": "1.0.0",
+    "entry": "bin/grid-check",
+    "terms": "表格去重｜重复行｜CSV 文本｜数据整理",
+    "example": "--help",
+    "note": "检查结果应由人复核。"
+  },
+  {
+    "id": "plain-sum",
+    "name": "段落整理",
+    "category": "文档",
+    "url": "https://example.org/tools/plain-sum",
+    "version": "1.0.0",
+    "entry": "bin/plain-sum",
+    "terms": "读书笔记｜文本摘要｜笔记合并｜summary",
+    "example": "--help",
+    "note": "仅作分类展示。"
+  },
+  {
+    "id": "image-size",
+    "name": "尺寸清单",
+    "category": "图形",
+    "url": "https://example.org/tools/image-size",
+    "version": "1.0.0",
+    "entry": "bin/image-size",
+    "terms": "图片尺寸｜文件批量检查｜image dimensions",
+    "example": "--help",
+    "note": "示例工具，无真实安装物。"
+  },
+  {
+    "id": "time-tag",
+    "name": "录音索引",
+    "category": "音频",
+    "url": "https://example.org/tools/time-tag",
+    "version": "1.0.0",
+    "entry": "bin/time-tag",
+    "terms": "音频标记｜录音时间轴｜时间戳｜audio",
+    "example": "--help",
+    "note": "不采集音频。"
+  }
+]
